@@ -1,0 +1,19 @@
+{
+  "name": "kizy-s-nft-marketplace",
+  "version": "1.0.0",
+  "description": "一个简单的NFT实现合约\r 实现用户NFT铸造，购买，拍卖以及交易历史查询",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.2",
+    "hardhat": "^2.26.3"
+  }
+}
